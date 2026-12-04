@@ -1,0 +1,371 @@
+{
+  "title": "Controllo degli atti",
+  "description": "Estrai a sorte il 10% degli atti ogni semestre e verifica i requisiti con una lista chiara, così il controllo richiede meno tempo.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "controlli",
+      "title": "Atti da controllare",
+      "description": "Confronta i requisiti richiesti con quelli verificati. Gli atti in elenco sono inventati.",
+      "metrics": [
+        {
+          "label": "Atti estratti",
+          "value": "8"
+        },
+        {
+          "label": "Da controllare",
+          "value": "3"
+        },
+        {
+          "label": "Con rilievi",
+          "value": "2"
+        },
+        {
+          "label": "Scadenza semestrale",
+          "value": "30/06/2026"
+        }
+      ],
+      "columns": [
+        "Atto",
+        "Tipo",
+        "Ufficio",
+        "Responsabile",
+        "Data",
+        "Requisito richiesto",
+        "Requisito verificato",
+        "Esito"
+      ],
+      "rows": [
+        [
+          "Determinazione Lumo 14",
+          "Acquisto",
+          "Servizi interni Nubi",
+          "Vela Rini",
+          "04/02/2026",
+          "Motivazione presente",
+          "Motivazione presente",
+          "Conforme"
+        ],
+        [
+          "Delibera Vela 08",
+          "Organizzazione",
+          "Segreteria Nubi",
+          "Nubi Sera",
+          "11/02/2026",
+          "Pareri allegati",
+          "Parere mancante",
+          "Da rivedere"
+        ],
+        [
+          "Determinazione Nubi 22",
+          "Incarico",
+          "Personale Lumo",
+          "Lumo Tavi",
+          "19/02/2026",
+          "Durata indicata",
+          "Durata indicata",
+          "Conforme"
+        ],
+        [
+          "Decreto Vela 03",
+          "Personale",
+          "Personale Lumo",
+          "Vela Rini",
+          "03/03/2026",
+          "Firma presente",
+          "Firma presente",
+          "Conforme"
+        ],
+        [
+          "Delibera Lumo 17",
+          "Servizio",
+          "Segreteria Nubi",
+          "Nubi Sera",
+          "10/03/2026",
+          "Parere richiesto",
+          "Parere da acquisire",
+          "Da rivedere"
+        ],
+        [
+          "Determinazione Vela 31",
+          "Acquisto",
+          "Servizi interni Nubi",
+          "Lumo Tavi",
+          "18/03/2026",
+          "Criterio di scelta indicato",
+          "Da verificare",
+          "Da controllare"
+        ],
+        [
+          "Decreto Nubi 06",
+          "Organizzazione",
+          "Segreteria Nubi",
+          "Vela Rini",
+          "24/03/2026",
+          "Motivazione presente",
+          "Da verificare",
+          "Da controllare"
+        ],
+        [
+          "Determinazione Lumo 28",
+          "Incarico",
+          "Personale Lumo",
+          "Nubi Sera",
+          "31/03/2026",
+          "Durata indicata",
+          "Da verificare",
+          "Da controllare"
+        ]
+      ],
+      "form": [
+        "Atto",
+        "Tipo",
+        "Ufficio",
+        "Responsabile",
+        "Data",
+        "Requisito richiesto",
+        "Requisito verificato",
+        "Esito"
+      ]
+    },
+    {
+      "id": "verifiche",
+      "title": "Lista delle verifiche",
+      "description": "Consulta i controlli da completare e i rilievi da chiudere.",
+      "metrics": [
+        {
+          "label": "Da fare",
+          "value": "3"
+        },
+        {
+          "label": "Da chiudere",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Atto",
+        "Tipo",
+        "Ufficio",
+        "Responsabile",
+        "Data",
+        "Controllo",
+        "Nota",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "Determinazione Vela 31",
+          "Acquisto",
+          "Servizi interni Nubi",
+          "Lumo Tavi",
+          "18/03/2026",
+          "Criterio di scelta",
+          "Verificare che sia indicato",
+          "Da fare"
+        ],
+        [
+          "Decreto Nubi 06",
+          "Organizzazione",
+          "Segreteria Nubi",
+          "Vela Rini",
+          "24/03/2026",
+          "Motivazione",
+          "Controllare il testo",
+          "Da fare"
+        ],
+        [
+          "Determinazione Lumo 28",
+          "Incarico",
+          "Personale Lumo",
+          "Nubi Sera",
+          "31/03/2026",
+          "Durata",
+          "Verificare il periodo",
+          "Da fare"
+        ],
+        [
+          "Delibera Vela 08",
+          "Organizzazione",
+          "Segreteria Nubi",
+          "Nubi Sera",
+          "11/02/2026",
+          "Pareri",
+          "Richiedere il parere mancante",
+          "Da chiudere"
+        ],
+        [
+          "Delibera Lumo 17",
+          "Servizio",
+          "Segreteria Nubi",
+          "Lumo Tavi",
+          "10/03/2026",
+          "Parere richiesto",
+          "Acquisire il parere",
+          "Da chiudere"
+        ],
+        [
+          "Decreto Vela 03",
+          "Personale",
+          "Personale Lumo",
+          "Vela Rini",
+          "03/03/2026",
+          "Firma",
+          "Firma presente",
+          "Chiuso"
+        ],
+        [
+          "Determinazione Nubi 22",
+          "Incarico",
+          "Personale Lumo",
+          "Lumo Tavi",
+          "19/02/2026",
+          "Durata",
+          "Durata indicata",
+          "Chiuso"
+        ],
+        [
+          "Determinazione Lumo 14",
+          "Acquisto",
+          "Servizi interni Nubi",
+          "Vela Rini",
+          "04/02/2026",
+          "Motivazione",
+          "Motivazione presente",
+          "Chiuso"
+        ]
+      ],
+      "form": [
+        "Atto",
+        "Tipo",
+        "Ufficio",
+        "Responsabile",
+        "Data",
+        "Controllo",
+        "Nota",
+        "Stato"
+      ]
+    },
+    {
+      "id": "calendario-controlli",
+      "title": "Scadenze dei controlli",
+      "description": "Tieni sott'occhio le date dei controlli e la chiusura del semestre.",
+      "metrics": [
+        {
+          "label": "Scadenze in arrivo",
+          "value": "3"
+        },
+        {
+          "label": "Controlli conclusi",
+          "value": "3"
+        }
+      ],
+      "columns": [
+        "Atto",
+        "Tipo",
+        "Ufficio",
+        "Responsabile",
+        "Data",
+        "Scadenza controllo",
+        "Nota",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "Determinazione Vela 31",
+          "Acquisto",
+          "Servizi interni Nubi",
+          "Lumo Tavi",
+          "18/03/2026",
+          "10/04/2026",
+          "Controllo da completare",
+          "Da fare"
+        ],
+        [
+          "Decreto Nubi 06",
+          "Organizzazione",
+          "Segreteria Nubi",
+          "Vela Rini",
+          "24/03/2026",
+          "17/04/2026",
+          "Controllo da completare",
+          "Da fare"
+        ],
+        [
+          "Determinazione Lumo 28",
+          "Incarico",
+          "Personale Lumo",
+          "Nubi Sera",
+          "31/03/2026",
+          "24/04/2026",
+          "Controllo da completare",
+          "Da fare"
+        ],
+        [
+          "Delibera Vela 08",
+          "Organizzazione",
+          "Segreteria Nubi",
+          "Nubi Sera",
+          "11/02/2026",
+          "20/03/2026",
+          "Parere da acquisire",
+          "Da chiudere"
+        ],
+        [
+          "Delibera Lumo 17",
+          "Servizio",
+          "Segreteria Nubi",
+          "Lumo Tavi",
+          "10/03/2026",
+          "27/03/2026",
+          "Parere da acquisire",
+          "Da chiudere"
+        ],
+        [
+          "Decreto Vela 03",
+          "Personale",
+          "Personale Lumo",
+          "Vela Rini",
+          "03/03/2026",
+          "13/03/2026",
+          "Verifica completata",
+          "Chiuso"
+        ],
+        [
+          "Determinazione Nubi 22",
+          "Incarico",
+          "Personale Lumo",
+          "Lumo Tavi",
+          "19/02/2026",
+          "06/03/2026",
+          "Verifica completata",
+          "Chiuso"
+        ],
+        [
+          "Determinazione Lumo 14",
+          "Acquisto",
+          "Servizi interni Nubi",
+          "Vela Rini",
+          "04/02/2026",
+          "20/02/2026",
+          "Verifica completata",
+          "Chiuso"
+        ]
+      ],
+      "form": [
+        "Atto",
+        "Tipo",
+        "Ufficio",
+        "Responsabile",
+        "Data",
+        "Scadenza controllo",
+        "Nota",
+        "Stato"
+      ]
+    }
+  ],
+  "layout": "confronto",
+  "theme": {
+    "palette": "bordeaux-oro",
+    "fonts": "classico"
+  }
+}
